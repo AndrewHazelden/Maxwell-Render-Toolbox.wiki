@@ -6,6 +6,11 @@ To make it easier to review Maxwell Render based panoramic 360 &deg; images, [An
 
 Currently 9 of the most popular media player tools are supported in PanoView. You can read the script's source code for installation details and on what changes can be made to the tool's configuration.
 
+## Download the Script ##
+You can download version 1.0.1 of the PanoView for Maxwell Render script here:
+
+[panoview-for-maxwell-render.zip](http://www.andrewhazelden.com/projects/domemaster3D/maxwell/panoview-for-maxwell-render.zip)
+
 ## PanoView Demo Video ##
 
 You can view a [short demo video](https://www.youtube.com/watch?v=m83kwBiqqHY) of the PanoView script on Youtube.
