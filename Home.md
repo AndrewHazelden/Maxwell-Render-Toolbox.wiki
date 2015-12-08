@@ -28,4 +28,6 @@ The core developer is [Andrew Hazelden](http://www.andrewhazelden.com/). If you 
 - [PanoView for Maxwell Render](PanoView-for-Maxwell-Render)
 - [Automagic VR for Maxwell Render](Automagic-VR-for-Maxwell-Render)
 
-
+## Other Wiki Pages ##
+- [Version History](Version-History)
+- [Supporting Open Source Libraries](Open-Source-Tools)
