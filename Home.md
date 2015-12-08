@@ -25,5 +25,7 @@ The core developer is [Andrew Hazelden](http://www.andrewhazelden.com/). If you 
 
 ## PyMaxwell Based Tools ##
 
-- [PanoView for Maxwell Render](blob/master/MaxwellRenderToolbox/docs/panoview_for_maxwell_render.md)
-- [Automagic VR for Maxwell Render](blob/master/MaxwellRenderToolbox/docs/automagic_latlong_stereo.md)
+- [PanoView for Maxwell Render](PanoView-for-Maxwell-Render)
+- [Automagic VR for Maxwell Render](Automagic-VR-for-Maxwell-Render)
+
+
