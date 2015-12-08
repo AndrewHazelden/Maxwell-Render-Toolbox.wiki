@@ -19,9 +19,9 @@ The core developer is [Andrew Hazelden](http://www.andrewhazelden.com/). If you 
 ## Installation Topics ##
 
 - [Maxwell Render Toolbox Install](Maxwell-Render-Toolbox-Install)
-- [Windows Manual Install](Maxwell-Render-Toolbox-Install#windows-install)
-- [Mac OS X Manual Install](Maxwell-Render-Toolbox-Install#mac-install)
-- [Linux Manual Install](Maxwell-Render-Toolbox-Install#linux-install)
+  - [Windows Manual Install](Maxwell-Render-Toolbox-Install#windows-install)
+  - [Mac OS X Manual Install](Maxwell-Render-Toolbox-Install#mac-install)
+  - [Linux Manual Install](Maxwell-Render-Toolbox-Install#linux-install)
 
 ## Maxwell Render Based Scripts ##
 
