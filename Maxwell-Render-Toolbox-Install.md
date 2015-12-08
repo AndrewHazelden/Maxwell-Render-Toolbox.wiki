@@ -2,19 +2,19 @@
 
 The current version of Maxwell Render Toolbox supports Maxwell Render 3.2.0.4 and higher, and works on Windows 7+ 64-bit, Mac OS X 10.9, 10.10, or 10.11, and RHEL / Fedora / Centos Linux.
 
-![Windows Installer](images/maxwell-render-toolbox-windows-install.png)
+![Windows Installer](http://www.andrewhazelden.com/projects/domemaster3D/wiki/maxwell/maxwell-render-toolbox-windows-install.png)
 
 The Windows based Maxwell Render Toolbox installer will place the software in the folder:
 
 `C:\Program Files\MaxwellRenderToolbox\`  
 
-![Installation Folder](images/windows-install-folder.png)
+![Installation Folder](http://www.andrewhazelden.com/projects/domemaster3D/wiki/maxwell/windows-install-folder.png)
 
 ### Start Menu items ###
 
 A Maxwell Render Toolbox Start menu folder is created that has a link to the uninstaller, the `Maxwell Render Toolbox Guide` HTML documentation, the `Examples` folder, and the `Maxwell Render Toolbox` folder.
 
-![Start Menu Items](images/start-menu-item.png)
+![Start Menu Items](http://www.andrewhazelden.com/projects/domemaster3D/wiki/maxwell/start-menu-item.png)
 
 <a name="windows-install"></a>
 ### Windows Manual Install ###
