@@ -23,7 +23,7 @@ The core developer is [Andrew Hazelden](http://www.andrewhazelden.com/). If you 
 - [Mac OS X Manual Install](Maxwell-Render-Toolbox-Install#mac-install)
 - [Linux Manual Install](Maxwell-Render-Toolbox-Install#linux-install)
 
-## PyMaxwell Based Tools ##
+## Maxwell Render Based Scripts ##
 
 - [PanoView for Maxwell Render](PanoView-for-Maxwell-Render)
 - [Automagic VR for Maxwell Render](Automagic-VR-for-Maxwell-Render)
