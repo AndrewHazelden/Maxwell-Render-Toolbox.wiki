@@ -1,6 +1,6 @@
 ## Overview ##
 
-![PanoView for Maxwell Render Screenshot](http://www.andrewhazelden.com/projects/domemaster3D/wiki/maxwell/panoview-for-maxwell-screenshot.png)
+![PanoView for Maxwell Render Screenshot](http://www.andrewhazelden.com/projects/maxwell/images/panoview-for-maxwell-screenshot.png)
 
 To make it easier to review Maxwell Render based panoramic 360 &deg; images, [Andrew Hazelden](http://www.andrewhazelden.com) has prepared a javascript tool called PanoView that allows you to send your panoramic LatLong and fulldome imagery straight from the Maxwell Render window to your Oculus Rift HMD and a desktop media viewer of your choice.
 
@@ -50,19 +50,36 @@ Note that only some of the viewing tools can handle EXR files natively but every
 
 ## PanoView.ms Script Installation ##
 
-**Step 1.** Place this Maxwell PanoView.ms javascript file in your Maxwell 3 scripts folder:
+**Step 1.** You can either run the script from inside the MaxwellRenderToolbox scripts folder, or optionally copy the script file to your Maxwell 3.2 scripts directory:
+**Windows**
 
-        C:\Program Files\Next Limit\Maxwell 3\scripts
+`C:/Program Files/Next Limit/Maxwell 3/scripts/`
+
+**Linux**
+
+`/opt/maxwell-3.2/scripts/`
+
+or
+
+`$HOME/maxwell-3.2/scripts/`
+
+or
+
+`$HOME/maxwell64-3.2/scripts/`
+
+**Mac**
+
+`/Applications/Maxwell 3/scripts/`
 
 **Step 2.** Launch Maxwell Render, and then display the script window.
 
 **Step 3.** Use the "Load" button in the script window to open up the PanoView.ms script in Maxwell Render.
 
-![Script Window](http://www.andrewhazelden.com/projects/domemaster3D/wiki/maxwell/maxwell-render-script-window.png)
+![Script Window](http://www.andrewhazelden.com/projects/maxwell/images/maxwell-render-script-window.png)
 
 **Step 4.** Hit the "play" triangle button to run the script when you have a fulldome or latlong image in the maxwell.exe render view.
 
-![Run the Script](http://www.andrewhazelden.com/projects/domemaster3D/wiki/maxwell/maxwell-render-run-the-script.png)
+![Run the Script](http://www.andrewhazelden.com/projects/maxwell/images/maxwell-render-run-the-script.png)
 
 **Step 5.** If any of the specific viewer tools fail to launch when selected, you may have to check that the executable path variable "viewerPath" is correct for the specific version of the viewer tool that is installed on your hard drive.
 
