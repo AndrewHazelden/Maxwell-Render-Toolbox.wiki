@@ -2,16 +2,16 @@
 
 The `automagicLatLongStereo.py` script is used to quickly prepare your Maxwell Studio mxs scenes for rendering immersive 360&deg; LatLong Stereo VR content.
 
-![Script Screenshot](http://www.andrewhazelden.com/projects/domemaster3D/wiki/maxwell/automagic_screenshot.png)
+![Script Screenshot](http://www.andrewhazelden.com/projects/maxwell/images/automagic_screenshot.png)
 
 ## Download the Script ##
 You can download version 0.3 of the Automagic VR for Maxwell Render script here:
 
-[automagic_vr_for_maxwell_studio.zip](http://www.andrewhazelden.com/projects/domemaster3D/maxwell/automagic_vr_for_maxwell_studio.zip)
+[automagic_vr_for_maxwell_studio.zip](http://www.andrewhazelden.com/projects/maxwell/images/automagic_vr_for_maxwell_studio.zip)
 
 ## Script Installation ##
 
-Copy the "stereo" folder to your Maxwell 3.2 scripts directory:
+You can either run the script from inside the MaxwellRenderToolbox scripts folder, or optionally copy the script file to your Maxwell 3.2 scripts directory:
 
 **Windows**
 
@@ -29,7 +29,7 @@ or
 
 `/Applications/Maxwell 3/scripts/`
 
-![Install the Script](http://www.andrewhazelden.com/projects/domemaster3D/wiki/maxwell/maxwell3_scripts_folder.png)
+![Install the Script](http://www.andrewhazelden.com/projects/maxwell/images/maxwell3_scripts_folder.png)
 
 
 ## How do I use the script? ##
@@ -37,14 +37,14 @@ or
 Step 1.
 Edit your Maxwell MXS scene file so there is only one camera. Set the focus distance on the camera to target the exact location in the scene that you want to use as the stereo camera rig's zero parallax distance (which is the convergence point for the left and right eyes). Then add the LatLong Stereo lens shader to the camera. 
 
-![Maxwell Studio](http://www.andrewhazelden.com/projects/domemaster3D/wiki/maxwell/mxs_in_maxwell_studio.png)
+![Maxwell Studio](http://www.andrewhazelden.com/projects/maxwell/images/mxs_in_maxwell_studio.png)
 
 Step 2.
 Launch PyMaxwell and open up the `automagicLatLongStereo.py` python script.
 
 Step 3. Customize the settings in the script.
 
-![Edit the Script](http://www.andrewhazelden.com/projects/domemaster3D/wiki/maxwell/pymaxwell_script_editing.png)
+![Edit the Script](http://www.andrewhazelden.com/projects/maxwell/images/pymaxwell_script_editing.png)
 
 Edit the "mxsFilePath" variable in the main function near the bottom of this script and specify your Maxwell Studio based MXS scene file.
 
@@ -72,9 +72,9 @@ If you wanted to render just the center camera view automatically you would set 
     centerView = 1
 
 
-Step 4. Select the Script > Run menu item in PyMaxwell.
+Step 4. Select the **Script > Run** menu item in PyMaxwell.
 
-![Run the Script](http://www.andrewhazelden.com/projects/domemaster3D/wiki/maxwell/pymaxwell_run_script.png)
+![Run the Script](http://www.andrewhazelden.com/projects/maxwell/images/pymaxwell_run_script.png)
 
 The script will start running. First the script will verify the mxs scene file exists.
 
@@ -86,4 +86,4 @@ Then the lens shader's camera view is adjusted so a set of center, left and righ
 
 Then the LatLong Stereo camera views that are enabled for rendering with either the "leftView = 1" and "rightView = 1", or "centerView = 1" options will be rendered in Maxwell Render.
 
-![Console Output](http://www.andrewhazelden.com/projects/domemaster3D/wiki/maxwell/pymaxwell_automagic_console_output.png)
+![Console Output](http://www.andrewhazelden.com/projects/maxwell/images/pymaxwell_automagic_console_output.png)
