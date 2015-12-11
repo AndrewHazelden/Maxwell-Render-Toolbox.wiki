@@ -1,6 +1,3 @@
-# MXI to GearVR Cubic Panorama Converter v0.1#
-2015-12-11 1.08 AM
-----
 By Andrew Hazelden  
 Email: [andrew@andrewhazelden.com](mailto:andrew@andrewhazelden.com)  
 Blog: [http://www.andrewhazelden.com](http://www.andrewhazelden.com)  
