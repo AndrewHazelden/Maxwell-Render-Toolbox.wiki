@@ -9,7 +9,7 @@ The `mxi2gearvrcube.py` script will convert a set of Maxwell .mxi based LatLong 
 
 ## How do I use the script? ##
 
-Step 1.Render out a set of Left and Right view LatLong Stereo images and save the .mxi files.
+Step 1. Render out a set of Left and Right view LatLong Stereo images and save the .mxi files.
 
 Step 2. Launch PyMaxwell and open up the `mxi2gearvrcube.py` python script.
 
