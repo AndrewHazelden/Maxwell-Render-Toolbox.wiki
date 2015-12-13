@@ -1,7 +1,3 @@
-By Andrew Hazelden  
-Email: [andrew@andrewhazelden.com](mailto:andrew@andrewhazelden.com)  
-Blog: [http://www.andrewhazelden.com](http://www.andrewhazelden.com)  
-
 ## Description ##
 The `mxi2photosphere.py` script will embed the Google Photosphere EXIF metadata into a LatLong panorama. This makes it easier to view the panoramic rendering on Google+ and on a Google Cardboard HMD display.
 
