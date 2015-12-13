@@ -27,6 +27,7 @@ The core developer is [Andrew Hazelden](http://www.andrewhazelden.com/). If you 
 
 - [PanoView for Maxwell Render](PanoView-for-Maxwell-Render)
 - [Automagic VR for Maxwell Render](Automagic-VR-for-Maxwell-Render)
+- [MXI to Anaglyph](MXI-to-Anaglyph-Stereo)
 - [MXI to GearVR Cubic Panorama Converter](MXI-to-GearVR-Cubic-Panorama-Converter)
 - [MXI to Google Photosphere](MXI-to-Google-Photosphere)
 
