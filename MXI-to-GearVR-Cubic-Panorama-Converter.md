@@ -1,3 +1,5 @@
+![GearVR Cubic Panorama](http://www.andrewhazelden.com/projects/maxwell/images/cubex_gearvr_stereo.jpg)
+
 ## Description ##
 The `mxi2gearvrcube.py` script will convert a set of Maxwell .mxi based LatLong Stereo panoramas into a Gear VR stereo cubemap style horizontal strip panorama. The script uses PyMaxwell, Panotools, and Imagemagick to do the panoramic conversions.
 
@@ -13,4 +15,4 @@ Step 3. Edit the "mxsLeftImagePath" and the "mxsRightImagePath" variable in the 
 
 Step 4. Select the **Script > Run** menu item in PyMaxwell.
 
-Step 5. A Gear VR style stereo cubemap has been generated at this point with the name of `<Scene>_GearVR_Stereo.png` and is saved in the same folder as the original .mxi image. The folder where the new Gear VR image has been saved to will be opened up automatically in your desktop file browser.
+Step 5. A Gear VR style stereo cubemap has been generated at this point with the name of `<Scene_L>_GearVR_Stereo.png` and is saved in the same folder as the original .mxi image. The folder where the new Gear VR image has been saved to will be opened up automatically in your desktop file browser.
