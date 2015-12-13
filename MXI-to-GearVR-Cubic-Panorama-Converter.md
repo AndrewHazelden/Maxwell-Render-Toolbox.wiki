@@ -1,7 +1,3 @@
-By Andrew Hazelden  
-Email: [andrew@andrewhazelden.com](mailto:andrew@andrewhazelden.com)  
-Blog: [http://www.andrewhazelden.com](http://www.andrewhazelden.com)  
-
 ## Description ##
 The `mxi2gearvrcube.py` script will convert a set of Maxwell .mxi based LatLong Stereo panoramas into a Gear VR stereo cubemap style horizontal strip panorama. The script uses PyMaxwell, Panotools, and Imagemagick to do the panoramic conversions.
 
