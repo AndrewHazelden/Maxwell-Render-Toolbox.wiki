@@ -1,5 +1,9 @@
 <a name="version-history"></a>
 
+## Version 0.1.4 - 2015-12-14 ##
+
+- Added the **MXS to Render** script `mxs2render.py` that makes it easy to render out a single frame .mxs file or a whole directory of .mxs files. You can use the script to easily set rendering overrides that will be used when you batch render each of the files.
+
 ## Version 0.1.3 - 2015-12-13 ##
 
 - Added the **MXI to Anaglyph Stereo Converter** script `mxi2anaglyph.py` script that outputs a red/cyan stereo image.
